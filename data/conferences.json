@@ -1,87 +1,5 @@
 [
   {
-    "title": "ISCA",
-    "full_name": "ACM International Symposium on Computer Architecture",
-    "rank_core": "A*",
-    "is_csrankings": true,
-    "organizer": "ACM",
-    "link": "https://iscaconf.org/isca2027/",
-    "deadlines": {
-      "full_paper": "2026-11-16T23:59:00",
-      "abstract": "2026-11-09T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Atlanta, Georgia, USA",
-    "date": "June 5-9, 2027",
-    "domains": [
-      "Systems",
-      "SE & PL"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "CVPR",
-    "full_name": "IEEE Conference on Computer Vision and Pattern Recognition",
-    "rank_core": "A*",
-    "is_csrankings": true,
-    "organizer": "IEEE",
-    "link": "https://cvpr.thecvf.com/Conferences/2027",
-    "deadlines": {
-      "full_paper": "2026-11-16T23:59:00",
-      "abstract": "2026-11-10T23:59:00"
-    },
-    "timezone": "UTC-12",
-    "place": "Seattle, WA, United States",
-    "date": "June 22-25, 2027",
-    "domains": [
-      "CV & Multimedia",
-      "AI"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "WSDM",
-    "full_name": "ACM International Conference on Web Search and Data Mining",
-    "rank_core": "A",
-    "is_csrankings": true,
-    "organizer": "ACM",
-    "link": "https://wsdm-conference.org/2027/",
-    "deadlines": {
-      "full_paper": "2026-11-17T23:59:00"
-    },
-    "timezone": "UTC-12",
-    "place": "Cordis, Hong Kong SAR, China",
-    "date": "February 15 - 19, 2027",
-    "domains": [
-      "Data",
-      "AI"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "VLDB",
-    "full_name": "International Conference on Very Large Databases",
-    "rank_core": "A*",
-    "is_csrankings": true,
-    "organizer": "Other",
-    "link": "https://www.vldb.org/2027/",
-    "deadlines": {
-      "full_paper": "2026-12-01T17:00:00",
-      "abstract": "2026-11-25T17:00:00"
-    },
-    "timezone": "PT",
-    "place": "Athens, Greece",
-    "date": "August 23 - August 27, 2027",
-    "domains": [
-      "Data"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
     "title": "OSDI",
     "full_name": "Usenix Symposium on Operating Systems Design and Implementation",
     "rank_core": "A*",
@@ -102,6 +20,27 @@
     "artifact_badge": false
   },
   {
+    "title": "ISCA",
+    "full_name": "ACM International Symposium on Computer Architecture",
+    "rank_core": "A*",
+    "is_csrankings": true,
+    "organizer": "ACM",
+    "link": "https://iscaconf.org/isca2027/",
+    "deadlines": {
+      "full_paper": "2026-12-13T23:59:00",
+      "abstract": "2026-12-06T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Atlanta, Georgia, USA",
+    "date": "June 5-9, 2027",
+    "domains": [
+      "Systems",
+      "SE & PL"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "NAACL",
     "full_name": "North American Association for Computational Linguistics",
     "rank_core": "A",
@@ -116,6 +55,26 @@
     "date": "June 1-5, 2027",
     "domains": [
       "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "VLDB",
+    "full_name": "International Conference on Very Large Databases",
+    "rank_core": "A*",
+    "is_csrankings": true,
+    "organizer": "Other",
+    "link": "https://www.vldb.org/2027/",
+    "deadlines": {
+      "full_paper": "2027-01-01T17:00:00",
+      "abstract": "2026-12-25T17:00:00"
+    },
+    "timezone": "PT",
+    "place": "Athens, Greece",
+    "date": "August 23 - August 27, 2027",
+    "domains": [
+      "Data"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -192,9 +151,29 @@
     },
     "timezone": "AoE",
     "place": "San Jose, California, USA",
-    "date": "July 18-24, 2027",
+    "date": "July 20-22, 2027",
     "domains": [
       "Data",
+      "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "ICML",
+    "full_name": "International Conference on Machine Learning",
+    "rank_core": "A*",
+    "is_csrankings": true,
+    "organizer": "Other",
+    "link": "https://icml.cc/Conferences/2027",
+    "deadlines": {
+      "full_paper": "2027-01-22T23:59:00",
+      "abstract": "2027-01-14T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Riocentro, Rio de Janeiro, Brazil",
+    "date": "August 2-4, 2027",
+    "domains": [
       "AI"
     ],
     "open_access": false,
@@ -250,8 +229,29 @@
     },
     "timezone": "AoE",
     "place": "Prague, Czechia",
-    "date": "October 10-15, 2027",
+    "date": "October 13-15, 2027",
     "domains": [
+      "SE & PL"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "UIST",
+    "full_name": "ACM Symposium on User Interface Software and Technology",
+    "rank_core": "A*",
+    "is_csrankings": true,
+    "organizer": "ACM",
+    "link": "https://uist.acm.org/2027/",
+    "deadlines": {
+      "full_paper": "2027-04-07T23:59:00",
+      "abstract": "2027-03-31T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "VIECON - Vienna Congress & Convention Center, Vienna, Austria",
+    "date": "October 27-29, 2027",
+    "domains": [
+      "HCI",
       "SE & PL"
     ],
     "open_access": false,
@@ -5367,7 +5367,7 @@
     },
     "timezone": "AoE",
     "place": "Mexico City",
-    "date": "January 10-16, 2027",
+    "date": "January 13-15, 2027",
     "domains": [
       "SE & PL",
       "Theory"
@@ -5485,7 +5485,7 @@
       "full_paper": "2026-09-09T23:59:00"
     },
     "timezone": "AoE",
-    "place": "Crete, Greece",
+    "place": "Heraklion, Crete, Greece",
     "date": "April 11-15, 2027",
     "domains": [
       "Systems",
@@ -5644,7 +5644,7 @@
     },
     "timezone": "AoE",
     "place": "Huntington Beach, CA, USA",
-    "date": "June 13-19, 2027",
+    "date": "June 13-18, 2027",
     "domains": [
       "Data"
     ],
@@ -5731,19 +5731,41 @@
     "artifact_badge": false
   },
   {
-    "title": "ICML",
-    "full_name": "International Conference on Machine Learning",
+    "title": "CVPR",
+    "full_name": "IEEE Conference on Computer Vision and Pattern Recognition",
     "rank_core": "A*",
     "is_csrankings": true,
-    "organizer": "Other",
-    "link": "https://icml.cc/Conferences/2027",
+    "organizer": "IEEE",
+    "link": "https://cvpr.thecvf.com/Conferences/2027",
     "deadlines": {
-      "full_paper": "TBD"
+      "full_paper": "2026-11-16T23:59:00",
+      "abstract": "2026-11-10T23:59:00"
     },
-    "timezone": "AoE",
-    "place": "Riocentro, Rio de Janeiro, Brazil",
-    "date": "August 2-4, 2027",
+    "timezone": "UTC-12",
+    "place": "Seattle, WA, United States",
+    "date": "June 22-24, 2027",
     "domains": [
+      "CV & Multimedia",
+      "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "WSDM",
+    "full_name": "ACM International Conference on Web Search and Data Mining",
+    "rank_core": "A",
+    "is_csrankings": true,
+    "organizer": "ACM",
+    "link": "https://wsdm-conference.org/2027/",
+    "deadlines": {
+      "full_paper": "2026-11-17T23:59:00"
+    },
+    "timezone": "UTC-12",
+    "place": "Cordis, Hong Kong SAR, China",
+    "date": "February 16 - 18, 2027",
+    "domains": [
+      "Data",
       "AI"
     ],
     "open_access": false,
@@ -5867,334 +5889,6 @@
     "artifact_badge": false
   },
   {
-    "title": "ICDAR",
-    "full_name": "IEEE International Conference on Document Analysis and Recognition",
-    "rank_core": "A",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://icdar2027.org/",
-    "deadlines": {
-      "full_paper": "2026-11-15T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Kuala Lumpur, Malaysia",
-    "date": "August 18 - 22, 2027",
-    "domains": [
-      "Data"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "CAISE",
-    "full_name": "International Conference on Advanced Information Systems Engineering",
-    "rank_core": "A",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://deal.us.es/caise27/",
-    "deadlines": {
-      "full_paper": "2026-11-15T23:59:00",
-      "abstract": "2026-11-04T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Seville, Spain",
-    "date": "June 7-11, 2027",
-    "domains": [
-      "Data"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "EVOCOP",
-    "full_name": "European Conference on Evolutionary Computation in Combinatorial Optimisation",
-    "rank_core": "B",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://www.evostar.org/2027/evocop/",
-    "deadlines": {
-      "full_paper": "2026-11-16T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Mainz, Germany (hybrid)",
-    "date": "March 31-April 2, 2027",
-    "domains": [
-      "AI"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "EUROGP",
-    "full_name": "European Conference on Genetic Programming",
-    "rank_core": "B",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://www.evostar.org/2027/eurogp/",
-    "deadlines": {
-      "full_paper": "2026-11-16T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Mainz, Germany (hybrid)",
-    "date": "March 31-April 2, 2027",
-    "domains": [
-      "AI"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "EVOAPPLICATIONS",
-    "full_name": "International Conference on Applications of Evolutionary Computation",
-    "rank_core": "B",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://www.evostar.org/2027/evoapps/",
-    "deadlines": {
-      "full_paper": "2026-11-16T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Mainz, Germany (hybrid)",
-    "date": "March 31-April 2, 2027",
-    "domains": [
-      "AI"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "EVOMUSART",
-    "full_name": "International Conference on Artificial Intelligence in Music, Sound, Art and Design",
-    "rank_core": "C",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://www.evostar.org/2027/evomusart/",
-    "deadlines": {
-      "full_paper": "2026-11-16T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Mainz, Germany (hybrid)",
-    "date": "March 31-April 2, 2027",
-    "domains": [
-      "AI"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "IMC",
-    "full_name": "Internet Measurement Conference",
-    "rank_core": "A",
-    "is_csrankings": false,
-    "organizer": "ACM",
-    "link": "https://conferences.sigcomm.org/imc/2027/",
-    "deadlines": {
-      "full_paper": "2026-11-17T23:59:00",
-      "abstract": "2026-11-10T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Atlanta, GA, USA",
-    "date": "Oct 25-29, 2027",
-    "domains": [
-      "Networking",
-      "Data"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "DAC",
-    "full_name": "Design Automation Conf",
-    "rank_core": "A*",
-    "is_csrankings": false,
-    "organizer": "IEEE",
-    "link": "https://dac.com/2027/authors/call-for-contributions",
-    "deadlines": {
-      "full_paper": "2026-11-18T17:00:00",
-      "abstract": "2026-11-11T17:00:00"
-    },
-    "timezone": "UTC-8",
-    "place": "San Jose, CA",
-    "date": "July 11-14, 2027",
-    "domains": [
-      "Systems"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "MMSYS",
-    "full_name": "ACM Multimedia Systems Conference",
-    "rank_core": "A",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://2027.acmmmsys.org",
-    "deadlines": {
-      "full_paper": "2026-11-19T23:59:00",
-      "abstract": "2026-11-12T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Ghent, Belgium",
-    "date": "March 30 - April 2, 2027",
-    "domains": [
-      "Systems"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "ECOOP",
-    "full_name": "European Conference on Object-Oriented Programming",
-    "rank_core": "A",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://2027.ecoop.org/",
-    "deadlines": {
-      "full_paper": "2026-11-19T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Turin, Italy",
-    "date": "June 28 - July 2, 2027",
-    "domains": [
-      "SE & PL"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "PAKDD",
-    "full_name": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
-    "rank_core": "B",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://www.pakdd2027.org/",
-    "deadlines": {
-      "full_paper": "2026-11-20T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Wellington, New Zealand",
-    "date": "June 29-July 2, 2027",
-    "domains": [
-      "Data"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "DASFAA",
-    "full_name": "International Conference on Database Systems for Advanced Applications",
-    "rank_core": "B",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://dasfaa2027.github.io/",
-    "deadlines": {
-      "full_paper": "2026-11-25T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Shenyang, China",
-    "date": "May 27-30, 2027",
-    "domains": [
-      "Data"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "ESANN",
-    "full_name": "European Symposium on Artificial Neural Networks",
-    "rank_core": "B",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://www.esann.org/",
-    "deadlines": {
-      "full_paper": "2026-11-26T03:59:00"
-    },
-    "timezone": "UTC-8",
-    "place": "Bruges, Belgium and Online",
-    "date": "April 21 - 23, 2027",
-    "domains": [
-      "AI"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "ACISP",
-    "full_name": "Australasian Conference on Information Security and Privacy",
-    "rank_core": "Unranked",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://acisp.org/",
-    "deadlines": {
-      "full_paper": "2026-11-30T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Melbourne, Australia",
-    "date": "July 7-10, 2027",
-    "domains": [
-      "Security"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "SECON",
-    "full_name": "IEEE International Conference on Sensing, Communication and Networking",
-    "rank_core": "B",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://secon2027.ieee-secon.org/",
-    "deadlines": {
-      "full_paper": "2026-11-30T23:59:00"
-    },
-    "timezone": "UTC-5",
-    "place": "Lisbon, Portugal",
-    "date": "May 5-7, 2027",
-    "domains": [
-      "Networking"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "CSCWD",
-    "full_name": "International Conference on Computer Supported Cooperative Work in Design",
-    "rank_core": "C",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "http://2027.cscwd.org",
-    "deadlines": {
-      "full_paper": "2026-11-30T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Brisbane, Australia",
-    "date": "May 26-28, 2027",
-    "domains": [
-      "HCI"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "PETS",
-    "full_name": "Privacy Enhancing Technologies Symposium (was International Workshop of Privacy Enhancing Technologies)",
-    "rank_core": "A",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://petsymposium.org/cfp27.php",
-    "deadlines": {
-      "full_paper": "2026-11-30T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Delft, The Netherlands",
-    "date": "July 19-24, 2027",
-    "domains": [
-      "Security"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
     "title": "WOWMOM",
     "full_name": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks",
     "rank_core": "C",
@@ -6207,26 +5901,6 @@
     "timezone": "AoE",
     "place": "Irvine, California, USA",
     "date": "June 21-24, 2027",
-    "domains": [
-      "Systems"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "CCGRID",
-    "full_name": "IEEE International Symposium on Cluster, Cloud and Grid Computing",
-    "rank_core": "B",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://hpcclab.org/ccgrid27/",
-    "deadlines": {
-      "full_paper": "2026-12-01T23:59:00",
-      "abstract": "2026-11-24T23:59:00"
-    },
-    "timezone": "AoE",
-    "place": "Dallas-Fort Worth, Texas, USA",
-    "date": "May 24-27, 2027",
     "domains": [
       "Systems"
     ],
@@ -6320,8 +5994,7 @@
     "organizer": "Other",
     "link": "https://conf.researchr.org/home/CC-2027",
     "deadlines": {
-      "full_paper": "2026-12-03T23:59:00",
-      "abstract": "2026-12-01T23:59:00"
+      "full_paper": "2026-12-03T23:59:00"
     },
     "timezone": "AoE",
     "place": "Salt Lake City, Utah, USA",
@@ -6374,6 +6047,45 @@
     "artifact_badge": false
   },
   {
+    "title": "MIDDLEWARE",
+    "full_name": "ACM/IFIP/USENIX International Middleware Conference",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://middleware-conf.github.io/2027/",
+    "deadlines": {
+      "full_paper": "2026-12-04T23:59:00",
+      "abstract": "2026-11-27T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Kyoto, Japan",
+    "date": "December 13-17, 2027",
+    "domains": [
+      "Systems"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "PAKDD",
+    "full_name": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://www.pakdd2027.org/",
+    "deadlines": {
+      "full_paper": "2026-12-04T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Wellington, New Zealand",
+    "date": "June 29-July 2, 2027",
+    "domains": [
+      "Data"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "ICS",
     "full_name": "ACM International Conference on Supercomputing",
     "rank_core": "A",
@@ -6386,7 +6098,27 @@
     },
     "timezone": "AoE",
     "place": "Atlanta, Georgia, USA",
-    "date": "June 5-11, 2027",
+    "date": "June 5-8, 2027",
+    "domains": [
+      "Systems"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "CCGRID",
+    "full_name": "IEEE International Symposium on Cluster, Cloud and Grid Computing",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://hpcclab.org/ccgrid27/",
+    "deadlines": {
+      "full_paper": "2026-12-08T23:59:00",
+      "abstract": "2026-12-01T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Dallas-Fort Worth, Texas, USA",
+    "date": "May 24-27, 2027",
     "domains": [
       "Systems"
     ],
@@ -6406,7 +6138,7 @@
     },
     "timezone": "AoE",
     "place": "Huntington Beach, California, USA",
-    "date": "June 13-19, 2027",
+    "date": "June 13-18, 2027",
     "domains": [
       "Data"
     ],
@@ -6464,7 +6196,7 @@
     },
     "timezone": "UTC-12",
     "place": "Columbia, SC, USA",
-    "date": "June 27 - July 2, 2027",
+    "date": "June 30 - July 2, 2027",
     "domains": [
       "AI"
     ],
@@ -6512,6 +6244,26 @@
     "artifact_badge": false
   },
   {
+    "title": "ISPASS",
+    "full_name": "IEEE International Symposium on Performance Analysis of Systems and Software",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://ispass.org/2027/",
+    "deadlines": {
+      "full_paper": "2026-12-18T23:59:00",
+      "abstract": "2026-12-11T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "New York City, USA",
+    "date": "May 9-11, 2027",
+    "domains": [
+      "SE & PL"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "GMP",
     "full_name": "Geometry Modeling and Processing",
     "rank_core": "C",
@@ -6527,6 +6279,25 @@
     "date": "June 21-25, 2027",
     "domains": [
       "Theory"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "SECON",
+    "full_name": "IEEE International Conference on Sensing, Communication and Networking",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://secon2027.ieee-secon.org/",
+    "deadlines": {
+      "full_paper": "2026-12-22T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Lisbon, Portugal",
+    "date": "May 5-7, 2027",
+    "domains": [
+      "Networking"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -6601,7 +6372,7 @@
     },
     "timezone": "AoE",
     "place": "Atlanta, Georgia, USA",
-    "date": "June 7-11, 2027",
+    "date": "June 7-10, 2027",
     "domains": [
       "SE & PL"
     ],
@@ -6623,6 +6394,26 @@
     "date": "TBD",
     "domains": [
       "Systems"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "ICDCS",
+    "full_name": "International Conference on Distributed Computing Systems",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "IEEE",
+    "link": "https://icdcs2027.icdcs.org/",
+    "deadlines": {
+      "full_paper": "2027-01-13T23:59:00",
+      "abstract": "2027-01-06T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Melbourne, Australia",
+    "date": "July 5-8, 2027",
+    "domains": [
+      "Networking"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -6705,6 +6496,26 @@
     "artifact_badge": false
   },
   {
+    "title": "HPDC",
+    "full_name": "ACM International Symposium on High Performance Distributed Computing",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "IEEE",
+    "link": "https://hpdc.sci.utah.edu/2027/",
+    "deadlines": {
+      "full_paper": "2027-01-18T23:59:00",
+      "abstract": "2027-01-11T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Atlanta, GA, USA",
+    "date": "June 7-9, 2027",
+    "domains": [
+      "Systems"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "DIS",
     "full_name": "Designing Interactive Systems",
     "rank_core": "A",
@@ -6744,6 +6555,27 @@
     "artifact_badge": false
   },
   {
+    "title": "LICS",
+    "full_name": "IEEE Symposium on Logic in Computer Science",
+    "rank_core": "A*",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://lics.siglog.org/lics27/",
+    "deadlines": {
+      "full_paper": "2027-01-21T23:59:00",
+      "abstract": "2027-01-14T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Montréal, Canada",
+    "date": "June 21-24, 2027",
+    "domains": [
+      "SE & PL",
+      "Theory"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "ACNS",
     "full_name": "International Conference on Applied Cryptography and Network Security",
     "rank_core": "B",
@@ -6758,6 +6590,26 @@
     "date": "June 28 - July 1, 2027",
     "domains": [
       "Security"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "NETWORKING",
+    "full_name": "IFIP International Conference on Networking",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://networking.ifip.org/2027/",
+    "deadlines": {
+      "full_paper": "2027-01-22T23:59:00",
+      "abstract": "2027-01-15T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Dublin, Ireland",
+    "date": "June 13-16, 2027",
+    "domains": [
+      "Networking"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -7036,6 +6888,45 @@
     "artifact_badge": false
   },
   {
+    "title": "CCC",
+    "full_name": "IEEE Conference on Computational Complexity",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+    "deadlines": {
+      "full_paper": "2027-02-05T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Seattle, Washington, USA",
+    "date": "July 19-22, 2027",
+    "domains": [
+      "Theory"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "SPM",
+    "full_name": "ACM Symposium on Solid and Physical Modelling",
+    "rank_core": "C",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://spmconf2027.github.io/",
+    "deadlines": {
+      "full_paper": "2027-02-07T23:59:00",
+      "abstract": "2027-01-31T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Singapore",
+    "date": "June 21-25, 2027",
+    "domains": [
+      "Graphics & AR"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "INTERSPEECH",
     "full_name": "Interspeech (combined EuroSpeech and ICSLP in 2000)",
     "rank_core": "A",
@@ -7050,6 +6941,25 @@
     "date": "August 29 - September 2, 2027",
     "domains": [
       "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "ECOOP",
+    "full_name": "European Conference on Object-Oriented Programming",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://2027.ecoop.org/",
+    "deadlines": {
+      "full_paper": "2027-02-11T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Turin, Italy",
+    "date": "June 28 - July 2, 2027",
+    "domains": [
+      "SE & PL"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -7134,6 +7044,26 @@
     "artifact_badge": false
   },
   {
+    "title": "SAT",
+    "full_name": "International Conference on Theory and Applications of Satisfiability Testing",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://satisfiability.org/SAT27/",
+    "deadlines": {
+      "full_paper": "2027-02-22T23:59:00",
+      "abstract": "2027-02-15T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Barcelona, Spain",
+    "date": "July 5-9, 2027",
+    "domains": [
+      "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "ICFP",
     "full_name": "International Conference on Functional Programming",
     "rank_core": "A",
@@ -7148,6 +7078,64 @@
     "date": "September 26 - October 1, 2027",
     "domains": [
       "SE & PL"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "ICSME",
+    "full_name": "IEEE International Conference on Software Maintenance and Evolution (prior to 2014 was ICSM, IEEE International Conference on Software Maintenance)",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://conf.researchr.org/home/icsme-2027",
+    "deadlines": {
+      "full_paper": "2027-02-26T23:59:00",
+      "abstract": "2027-02-19T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Toronto, Canada",
+    "date": "September 7-11, 2027",
+    "domains": [
+      "SE & PL"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "PETS",
+    "full_name": "Privacy Enhancing Technologies Symposium (was International Workshop of Privacy Enhancing Technologies)",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://petsymposium.org/cfp27.php",
+    "deadlines": {
+      "full_paper": "2027-02-28T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Delft, The Netherlands",
+    "date": "July 19-24, 2027",
+    "domains": [
+      "Security"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "ACISP",
+    "full_name": "Australasian Conference on Information Security and Privacy",
+    "rank_core": "Unranked",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://acisp.org/",
+    "deadlines": {
+      "full_paper": "2027-03-01T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Melbourne, Australia",
+    "date": "July 7-10, 2027",
+    "domains": [
+      "Security"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -7173,20 +7161,21 @@
     "artifact_badge": false
   },
   {
-    "title": "ICSME",
-    "full_name": "IEEE International Conference on Software Maintenance and Evolution (prior to 2014 was ICSM, IEEE International Conference on Software Maintenance)",
+    "title": "ICDAR",
+    "full_name": "IEEE International Conference on Document Analysis and Recognition",
     "rank_core": "A",
     "is_csrankings": false,
     "organizer": "Other",
-    "link": "https://conf.researchr.org/home/icsme-2027",
+    "link": "https://icdar2027.org/",
     "deadlines": {
-      "full_paper": "2027-03-05T23:59:00"
+      "full_paper": "2027-03-05T23:59:00",
+      "abstract": "2027-02-26T23:59:00"
     },
     "timezone": "AoE",
-    "place": "Toronto, Canada",
-    "date": "September 7-11, 2027",
+    "place": "Kuala Lumpur, Malaysia",
+    "date": "August 18 - 22, 2027",
     "domains": [
-      "SE & PL"
+      "Data"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -7212,6 +7201,26 @@
     "artifact_badge": false
   },
   {
+    "title": "MODELS",
+    "full_name": "International Conference on Model Driven Engineering Languages and Systems (Previously UML, changed in 2005)",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://conf.researchr.org/home/models-2027",
+    "deadlines": {
+      "full_paper": "2027-03-19T23:59:00",
+      "abstract": "2027-03-12T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Budapest, Hungary",
+    "date": "TBD",
+    "domains": [
+      "SE & PL"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "ICIP",
     "full_name": "IEEE International Conference on Image Processing",
     "rank_core": "B",
@@ -7226,6 +7235,27 @@
     "date": "November 29-December 3, 2027",
     "domains": [
       "CV & Multimedia"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "IMC",
+    "full_name": "Internet Measurement Conference",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "ACM",
+    "link": "https://conferences.sigcomm.org/imc/2027/",
+    "deadlines": {
+      "full_paper": "2027-04-07T23:59:00",
+      "abstract": "2027-03-31T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Atlanta, GA, USA",
+    "date": "Oct 25-29, 2027",
+    "domains": [
+      "Networking",
+      "Data"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -7261,7 +7291,7 @@
     },
     "timezone": "AoE",
     "place": "Athens, Greece",
-    "date": "October 2-7, 2027",
+    "date": "October 4-7, 2027",
     "domains": [
       "AI"
     ],
@@ -35917,7 +35947,7 @@
     },
     "timezone": "AoE",
     "place": "Richmond, Virginia, United States",
-    "date": "March 9-12, 2027",
+    "date": "March 10-12, 2027",
     "domains": [
       "SE & PL"
     ],
@@ -36413,6 +36443,199 @@
     "artifact_badge": false
   },
   {
+    "title": "CAISE",
+    "full_name": "International Conference on Advanced Information Systems Engineering",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://deal.us.es/caise27/",
+    "deadlines": {
+      "full_paper": "2026-11-15T23:59:00",
+      "abstract": "2026-11-04T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Seville, Spain",
+    "date": "June 7-11, 2027",
+    "domains": [
+      "Data"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "EVOCOP",
+    "full_name": "European Conference on Evolutionary Computation in Combinatorial Optimisation",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://www.evostar.org/2027/evocop/",
+    "deadlines": {
+      "full_paper": "2026-11-16T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Mainz, Germany (hybrid)",
+    "date": "March 31-April 2, 2027",
+    "domains": [
+      "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "EUROGP",
+    "full_name": "European Conference on Genetic Programming",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://www.evostar.org/2027/eurogp/",
+    "deadlines": {
+      "full_paper": "2026-11-16T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Mainz, Germany (hybrid)",
+    "date": "March 31-April 2, 2027",
+    "domains": [
+      "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "EVOAPPLICATIONS",
+    "full_name": "International Conference on Applications of Evolutionary Computation",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://www.evostar.org/2027/evoapps/",
+    "deadlines": {
+      "full_paper": "2026-11-16T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Mainz, Germany (hybrid)",
+    "date": "March 31-April 2, 2027",
+    "domains": [
+      "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "EVOMUSART",
+    "full_name": "International Conference on Artificial Intelligence in Music, Sound, Art and Design",
+    "rank_core": "C",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://www.evostar.org/2027/evomusart/",
+    "deadlines": {
+      "full_paper": "2026-11-16T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Mainz, Germany (hybrid)",
+    "date": "March 31-April 2, 2027",
+    "domains": [
+      "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "DAC",
+    "full_name": "Design Automation Conf",
+    "rank_core": "A*",
+    "is_csrankings": false,
+    "organizer": "IEEE",
+    "link": "https://dac.com/2027/authors/call-for-contributions",
+    "deadlines": {
+      "full_paper": "2026-11-18T17:00:00",
+      "abstract": "2026-11-11T17:00:00"
+    },
+    "timezone": "UTC-8",
+    "place": "San Jose, CA",
+    "date": "July 11-14, 2027",
+    "domains": [
+      "Systems"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "MMSYS",
+    "full_name": "ACM Multimedia Systems Conference",
+    "rank_core": "A",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://2027.acmmmsys.org",
+    "deadlines": {
+      "full_paper": "2026-11-19T23:59:00",
+      "abstract": "2026-11-19T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Ghent, Belgium",
+    "date": "March 30 - April 2, 2027",
+    "domains": [
+      "Systems"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "DASFAA",
+    "full_name": "International Conference on Database Systems for Advanced Applications",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://dasfaa2027.github.io/",
+    "deadlines": {
+      "full_paper": "2026-11-25T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Shenyang, China",
+    "date": "May 27-30, 2027",
+    "domains": [
+      "Data"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "ESANN",
+    "full_name": "European Symposium on Artificial Neural Networks",
+    "rank_core": "B",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://www.esann.org/",
+    "deadlines": {
+      "full_paper": "2026-11-26T03:59:00"
+    },
+    "timezone": "UTC-8",
+    "place": "Bruges, Belgium and Online",
+    "date": "April 21 - 23, 2027",
+    "domains": [
+      "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "CSCWD",
+    "full_name": "International Conference on Computer Supported Cooperative Work in Design",
+    "rank_core": "C",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://cscwd2027.dailyeliteevents.com.au/",
+    "deadlines": {
+      "full_paper": "2026-11-30T23:59:00"
+    },
+    "timezone": "AoE",
+    "place": "Brisbane, Australia",
+    "date": "May 26-28, 2027",
+    "domains": [
+      "HCI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "ICPC",
     "full_name": "IEEE International Conference on Program Comprehension (previously IWPC, changed in 2006)",
     "rank_core": "A",
@@ -36465,6 +36688,25 @@
     "date": "August 23-27, 2027",
     "domains": [
       "Data"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "ICANN",
+    "full_name": "International Conference on Artificial Neural Networks",
+    "rank_core": "C",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://e-nns.org/icann2027/",
+    "deadlines": {
+      "full_paper": "TBD"
+    },
+    "timezone": "AoE",
+    "place": "Linköping, Sweden",
+    "date": "August 24-27, 2027",
+    "domains": [
+      "AI"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -36660,25 +36902,6 @@
     "artifact_badge": false
   },
   {
-    "title": "CCC",
-    "full_name": "IEEE Conference on Computational Complexity",
-    "rank_core": "A",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://computationalcomplexity.org/",
-    "deadlines": {
-      "full_paper": "TBD"
-    },
-    "timezone": "AoE",
-    "place": "Seattle, Washington, USA",
-    "date": "July 19-22, 2027",
-    "domains": [
-      "Theory"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
     "title": "CAV",
     "full_name": "Computer Aided Verification",
     "rank_core": "A*",
@@ -36755,20 +36978,20 @@
     "artifact_badge": false
   },
   {
-    "title": "ICDCS",
-    "full_name": "International Conference on Distributed Computing Systems",
-    "rank_core": "A",
+    "title": "ECSCW",
+    "full_name": "European Conference on Computer Supported Cooperative Work",
+    "rank_core": "B",
     "is_csrankings": false,
-    "organizer": "IEEE",
-    "link": "https://icdcs2027.icdcs.org/",
+    "organizer": "Other",
+    "link": "https://ecscw.eusset.eu/2027/",
     "deadlines": {
       "full_paper": "TBD"
     },
     "timezone": "AoE",
-    "place": "Melbourne, Australia",
-    "date": "July 5-8, 2027",
+    "place": "Limassol, Cyprus",
+    "date": "July 5-9, 2027",
     "domains": [
-      "Networking"
+      "HCI"
     ],
     "open_access": false,
     "artifact_badge": false
@@ -36831,51 +37054,12 @@
     "artifact_badge": false
   },
   {
-    "title": "LICS",
-    "full_name": "IEEE Symposium on Logic in Computer Science",
-    "rank_core": "A*",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://lics.siglog.org/lics27/",
-    "deadlines": {
-      "full_paper": "TBD"
-    },
-    "timezone": "AoE",
-    "place": "Montréal, Canada",
-    "date": "June 21-24, 2027",
-    "domains": [
-      "SE & PL",
-      "Theory"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
-    "title": "SPM",
-    "full_name": "ACM Symposium on Solid and Physical Modelling",
-    "rank_core": "C",
-    "is_csrankings": false,
-    "organizer": "Other",
-    "link": "https://igs2027singapore.github.io/",
-    "deadlines": {
-      "full_paper": "TBD"
-    },
-    "timezone": "AoE",
-    "place": "Singapore",
-    "date": "June 21-25, 2027",
-    "domains": [
-      "Graphics & AR"
-    ],
-    "open_access": false,
-    "artifact_badge": false
-  },
-  {
     "title": "SGP",
     "full_name": "Symposium on Geometry Processing",
     "rank_core": "B",
     "is_csrankings": false,
     "organizer": "Other",
-    "link": "https://igs2027singapore.github.io/",
+    "link": "https://sgp2027.github.io/",
     "deadlines": {
       "full_paper": "TBD"
     },
@@ -37327,6 +37511,26 @@
     "artifact_badge": false
   },
   {
+    "title": "ACM MM",
+    "full_name": "ACM Multimedia",
+    "rank_core": "A*",
+    "is_csrankings": false,
+    "organizer": "ACM",
+    "link": "https://2027.acmmm.org/",
+    "deadlines": {
+      "full_paper": "TBD"
+    },
+    "timezone": "AoE",
+    "place": "Hong Kong SAR, China",
+    "date": "November 8-12, 2027",
+    "domains": [
+      "CV & Multimedia",
+      "AI"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
     "title": "MICCAI",
     "full_name": "Medical Image Computing and Computer-Assisted Intervention",
     "rank_core": "A",
@@ -37360,6 +37564,25 @@
     "date": "October 11-13, 2023",
     "domains": [
       "Networking"
+    ],
+    "open_access": false,
+    "artifact_badge": false
+  },
+  {
+    "title": "ISMAR",
+    "full_name": "IEEE/ACM International Symposium on Mixed and Augmented Reality",
+    "rank_core": "A*",
+    "is_csrankings": false,
+    "organizer": "Other",
+    "link": "https://www.ieeeismar.net/2027/",
+    "deadlines": {
+      "full_paper": "TBD"
+    },
+    "timezone": "AoE",
+    "place": "Kobe, Japan",
+    "date": "October 11-15, 2027",
+    "domains": [
+      "Graphics & AR"
     ],
     "open_access": false,
     "artifact_badge": false
